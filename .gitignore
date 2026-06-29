@@ -1,0 +1,33 @@
+# --- OS / editor junk ---
+.DS_Store
+*.swp
+*.swo
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# --- Local environment config (use .env.example as template) ---
+.env
+
+# --- Third-party tooling (clone separately; see README) ---
+/llama.cpp/
+
+# --- Large model weights & training artifacts ---
+# Keep small configs (adapter_config.json, chat_template.jinja, ...),
+# ignore the heavy binaries / tokenizers that would bloat the repo.
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+tokenizer.json
+tokenizer.model
+**/checkpoint-*/
+/models/
+/merged_model/
+/out/
+/bk/
